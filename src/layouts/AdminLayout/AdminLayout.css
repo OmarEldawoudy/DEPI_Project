@@ -1,0 +1,316 @@
+/* ==============================
+   Admin Layout
+================================= */
+
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f7fa;
+}
+
+/* ==============================
+   Sidebar
+================================= */
+
+.admin-sidebar {
+  width: 260px;
+  min-width: 260px;
+  background: #142d4e;
+  color: white;
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+  z-index: 1000;
+}
+
+.admin-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: white;
+  padding: 0 8px 30px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.admin-logo-icon {
+  width: 43px;
+  height: 43px;
+  background: #159a91;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 21px;
+  flex-shrink: 0;
+}
+
+.admin-logo h2 {
+  font-size: 17px;
+  margin: 0 0 4px;
+}
+
+.admin-logo span {
+  color: #a9bdce;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.admin-sidebar-close {
+  display: none;
+  margin-left: auto;
+  border: none;
+  background: transparent;
+  color: #bdccda;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.admin-sidebar-close:hover {
+  color: #ff9466;
+}
+
+/* ==============================
+   Menu Label
+================================= */
+
+.admin-menu-label {
+  color: #8fa8be;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin: 32px 10px 15px;
+}
+
+/* ==============================
+   Navigation
+================================= */
+
+.admin-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.admin-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 14px;
+  color: #bdccda;
+  text-decoration: none;
+  border-radius: 9px;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.admin-nav-link svg {
+  font-size: 17px;
+  flex-shrink: 0;
+}
+
+.admin-nav-link:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+}
+
+.admin-nav-link.active {
+  background: #159a91;
+  color: white;
+}
+
+/* ==============================
+   Sidebar Bottom
+================================= */
+
+.admin-sidebar-bottom {
+  margin-top: auto;
+  padding-top: 25px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.admin-logout:hover {
+  background: rgba(255, 148, 102, 0.15);
+  color: #ff9466;
+}
+
+/* ==============================
+   Main Area
+================================= */
+
+.admin-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.admin-topbar {
+  height: 85px;
+  background: white;
+  border-bottom: 1px solid #e8edf2;
+  padding: 0 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.admin-topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.admin-topbar-left div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.admin-topbar-left span {
+  color: #8292a3;
+  font-size: 12px;
+}
+
+.admin-topbar-left strong {
+  color: #142d4e;
+  font-size: 16px;
+}
+
+/* ==============================
+   Menu Toggle
+================================= */
+
+.admin-menu-toggle {
+  display: none;
+  border: none;
+  background: none;
+  font-size: 20px;
+  color: #142d4e;
+  cursor: pointer;
+  padding: 8px;
+}
+
+.admin-menu-toggle:hover {
+  color: #159a91;
+}
+
+/* ==============================
+   User Info
+================================= */
+
+.admin-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.admin-user-avatar {
+  width: 42px;
+  height: 42px;
+  background: #e8f5f1;
+  color: #159a91;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.admin-user-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.admin-user-info strong {
+  color: #142d4e;
+  font-size: 13px;
+}
+
+.admin-user-info span {
+  color: #8997a6;
+  font-size: 11px;
+}
+
+/* ==============================
+   Content
+================================= */
+
+.admin-content {
+  padding: 35px;
+}
+
+/* ==============================
+   Sidebar Overlay
+================================= */
+
+.admin-sidebar-overlay {
+  display: none;
+  border: none;
+  padding: 0;
+}
+
+/* ==============================
+   Responsive
+================================= */
+
+@media (max-width: 900px) {
+
+  .admin-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 260px;
+    min-width: 260px;
+    height: 100vh;
+    overflow-y: auto;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+  }
+
+  .admin-sidebar.sidebar-open {
+    transform: translateX(0);
+  }
+
+  .admin-sidebar-close {
+    display: block;
+  }
+
+  .admin-sidebar-overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.55);
+    z-index: 999;
+    cursor: pointer;
+  }
+
+  .admin-menu-toggle {
+    display: block;
+  }
+
+  .admin-content {
+    padding: 25px 20px;
+  }
+
+}
+
+@media (max-width: 650px) {
+
+  .admin-topbar {
+    padding: 0 15px;
+    height: 75px;
+  }
+
+  .admin-content {
+    padding: 22px 14px;
+  }
+
+  .admin-user-info {
+    display: none;
+  }
+
+}

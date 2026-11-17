@@ -1,0 +1,378 @@
+/* ==============================
+   Main Header
+================================= */
+
+.main-header {
+  width: 100%;
+  background-color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* ==============================
+   Header Container
+================================= */
+
+.header-container {
+  width: 90%;
+  max-width: 1400px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ==============================
+   Top Bar
+================================= */
+
+.header-top {
+  background-color: #142d4e;
+  color: white;
+  padding: 10px 0;
+  font-size: 12px;
+}
+
+.header-top-left span,
+.header-top-right span {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.header-top svg {
+  color: #ff9466;
+}
+
+/* ==============================
+   Main Header
+================================= */
+
+.header-main {
+  padding: 20px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.header-main .header-container {
+  gap: 30px;
+}
+
+/* ==============================
+   Logo
+================================= */
+
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.logo-icon {
+  width: 48px;
+  height: 48px;
+  background-color: #159a91;
+  color: white;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.logo-icon svg {
+  font-size: 25px;
+  color: white;
+}
+
+.logo-text h2 {
+  color: #142d4e;
+  font-size: 21px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.logo-text h2 span {
+  color: #159a91;
+}
+
+.logo-text small {
+  display: block;
+  color: #94a3b8;
+  font-size: 10px;
+  margin-top: 4px;
+}
+
+/* ==============================
+   Search
+================================= */
+
+.header-search {
+  flex: 1;
+  max-width: 550px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  overflow: hidden;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.header-search:focus-within {
+  border-color: #159a91;
+  box-shadow: 0 0 0 3px rgba(21, 154, 145, 0.1);
+}
+
+.header-search input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  padding: 0 15px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #142d4e;
+  font-size: 13px;
+}
+
+.header-search input::placeholder {
+  color: #94a3b8;
+}
+
+.header-search button {
+  width: 50px;
+  height: 100%;
+  background-color: #159a91;
+  color: white;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.header-search button:hover {
+  background-color: #142d4e;
+}
+
+/* ==============================
+   Header Actions
+================================= */
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.header-account,
+.header-cart {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #142d4e;
+  text-decoration: none;
+}
+
+.header-account > svg {
+  font-size: 20px;
+  color: #159a91;
+}
+
+.header-actions small {
+  display: block;
+  color: #94a3b8;
+  font-size: 10px;
+  margin-bottom: 3px;
+}
+
+.header-actions span {
+  display: block;
+  color: #142d4e;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.header-account:hover span,
+.header-cart:hover span:not(.cart-count) {
+  color: #159a91;
+}
+
+/* ==============================
+   Cart Icon
+================================= */
+
+.cart-icon-wrapper {
+  position: relative;
+  color: #159a91;
+  font-size: 22px;
+}
+
+.cart-count {
+  position: absolute;
+  top: -11px;
+  right: -11px;
+  min-width: 19px;
+  height: 19px;
+  padding: 0 5px;
+  background-color: #ff9466;
+  color: white !important;
+  border-radius: 50px;
+  font-size: 11px !important;
+  font-weight: 700;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ==============================
+   Navigation
+================================= */
+
+.header-navigation {
+  background-color: #e8f5f1;
+}
+
+.header-navigation ul {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.header-navigation a {
+  display: block;
+  padding: 16px 0;
+  color: #142d4e;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s;
+}
+
+.header-navigation a:hover {
+  color: #159a91;
+}
+
+/* ==============================
+   Responsive
+================================= */
+
+@media (max-width: 1000px) {
+
+  .header-main .header-container {
+    flex-wrap: wrap;
+  }
+
+  .header-search {
+    order: 3;
+    max-width: 100%;
+    flex-basis: 100%;
+  }
+
+  .header-navigation ul {
+    gap: 22px;
+  }
+
+}
+
+/* ==============================
+   Mobile Navigation
+================================= */
+
+@media (max-width: 650px) {
+
+  .header-container {
+    width: 92%;
+  }
+
+  .header-top {
+    font-size: 10px;
+  }
+
+  .header-top-right {
+    display: none;
+  }
+
+  .header-main {
+    padding: 15px 0;
+  }
+
+  .logo-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+  }
+
+  .logo-icon svg {
+    font-size: 22px;
+  }
+
+  .logo-text h2 {
+    font-size: 17px;
+  }
+
+  .logo-text small {
+    font-size: 9px;
+  }
+
+  .header-actions {
+    gap: 15px;
+  }
+
+  .header-account > div,
+  .header-cart > div:not(.cart-icon-wrapper) {
+    display: none;
+  }
+
+  .header-account > svg {
+    font-size: 19px;
+  }
+
+  .cart-icon-wrapper {
+    font-size: 21px;
+  }
+
+  /* Navigation */
+
+  .header-navigation {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+  }
+
+  .header-navigation::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+
+  .header-navigation .header-container {
+    width: max-content;
+    margin-left: 4%;
+    margin-right: 4%;
+  }
+
+  .header-navigation ul {
+    gap: 22px;
+    white-space: nowrap;
+    flex-wrap: nowrap;
+  }
+
+  .header-navigation a {
+    font-size: 12px;
+    padding: 14px 0;
+  }
+
+}

@@ -157,11 +157,13 @@ namespace MedicalStore_Api
             }
 
          //   app.UseHttpsRedirection();
-            app.UseCors("react");
+           app.UseCors("react");
             app.UseAuthentication();
             app.UseAuthorization();
+            app.UseDefaultFiles();
             app.UseStaticFiles(); // Enable serving static files from wwwroot
             app.MapControllers();
+            app.MapFallbackToFile("index.html");
 
             app.Run();
         }

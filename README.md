@@ -1,3 +1,7 @@
+## Live demo
+
+http://medical-store.runasp.net
+
 # MedicalStore
 
 MedicalStore is a medical store web application, built as a group project for the DEPI Full Stack .NET Web Development track. It has two parts that run together:

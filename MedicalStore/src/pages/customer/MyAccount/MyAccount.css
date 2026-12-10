@@ -1,0 +1,534 @@
+.account-page {
+  min-height: 100vh;
+  background: #f8fafc;
+  padding: 50px 20px 80px;
+}
+
+.account-container {
+  max-width: 1250px;
+  margin: auto;
+}
+
+/* Welcome */
+
+.account-welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+  gap: 20px;
+}
+
+.account-welcome > div:first-child > span {
+  color: #159a91;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.account-welcome h1 {
+  color: #142d4e;
+  font-size: 36px;
+  font-weight: 800;
+  margin: 8px 0;
+}
+
+.account-welcome p {
+  color: #64748b;
+  margin: 0;
+}
+
+.account-member {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  padding: 15px 20px;
+  border-radius: 12px;
+  color: #159a91;
+}
+
+.account-member div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.account-member span {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.account-member strong {
+  color: #142d4e;
+  font-size: 13px;
+}
+
+/* Layout */
+
+.account-layout {
+  display: grid;
+  grid-template-columns: 245px 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+/* Sidebar */
+
+.account-sidebar {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.account-user {
+  padding: 30px 20px;
+  text-align: center;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.account-avatar {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background: #e8f5f1;
+  color: #159a91;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  font-weight: 800;
+  margin: 0 auto 12px;
+}
+
+.account-user h3 {
+  color: #142d4e;
+  font-size: 16px;
+  font-weight: 800;
+  margin-bottom: 5px;
+}
+
+.account-user span {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.account-navigation {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.account-navigation a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px;
+  border-radius: 8px;
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.account-navigation a svg {
+  font-size: 15px;
+}
+
+.account-navigation a:hover,
+.account-navigation a.active {
+  background: #e8f5f1;
+  color: #159a91;
+}
+
+.account-navigation .account-logout {
+  border-top: 1px solid #e2e8f0;
+  border-radius: 0;
+  margin-top: 10px;
+  padding-top: 20px;
+  color: #ef4444;
+}
+
+/* Main */
+
+.account-main {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* Statistics */
+
+.account-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.account-stat-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.stat-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.orders-icon {
+  background: #e8f5f1;
+  color: #159a91;
+}
+
+.delivered-icon {
+  background: #ecfdf5;
+  color: #10b981;
+}
+
+.pending-icon {
+  background: #fff7ed;
+  color: #f97316;
+}
+
+.account-stat-card div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.account-stat-card span {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.account-stat-card strong {
+  color: #142d4e;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+/* Sections */
+
+.account-section {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 25px;
+  scroll-margin-top: 25px;
+}
+
+.account-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.account-section-header > div > span {
+  color: #159a91;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.account-section-header h2 {
+  color: #142d4e;
+  font-size: 19px;
+  font-weight: 800;
+  margin: 7px 0 0;
+}
+
+.account-section-header > a {
+  color: #159a91;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.account-edit-btn {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: #e8f5f1;
+  color: #159a91;
+  padding: 10px 13px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Orders */
+
+.account-orders-table {
+  width: 100%;
+}
+
+.orders-table-heading,
+.orders-table-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 0.8fr 1fr 1fr;
+  gap: 12px;
+  align-items: center;
+  padding: 15px 10px;
+}
+
+.orders-table-heading {
+  background: #f8fafc;
+  border-radius: 8px;
+  color: #94a3b8;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.orders-table-row {
+  border-bottom: 1px solid #f1f5f9;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.orders-table-row:last-child {
+  border-bottom: none;
+}
+
+.orders-table-row > strong {
+  color: #142d4e;
+  font-size: 12px;
+}
+
+.order-status {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.order-status.delivered {
+  color: #10b981;
+}
+
+.order-status.processing {
+  color: #159a91;
+}
+
+.order-status.pending {
+  color: #f97316;
+}
+
+/* Profile */
+
+.account-profile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.account-info-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 15px;
+  background: #f8fafc;
+  border-radius: 10px;
+}
+
+.account-info-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 9px;
+  background: #e8f5f1;
+  color: #159a91;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.account-info-item div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.account-info-item span {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.account-info-item strong {
+  color: #142d4e;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+/* Address */
+
+.account-address-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #f8fafc;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.address-card-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 10px;
+  background: #e8f5f1;
+  color: #159a91;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.address-card-info strong {
+  color: #142d4e;
+  font-size: 13px;
+}
+
+.address-card-info p {
+  color: #94a3b8;
+  font-size: 12px;
+  margin: 5px 0 0;
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+  .account-layout {
+    grid-template-columns: 210px 1fr;
+  }
+
+  .orders-table-heading,
+  .orders-table-row {
+    grid-template-columns: 1fr 1fr 0.7fr 1fr;
+  }
+
+  .orders-table-heading span:last-child,
+  .orders-table-row .order-status {
+    display: none;
+  }
+}
+
+@media (max-width: 750px) {
+  .account-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .account-navigation {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .account-navigation .account-logout {
+    margin-top: 0;
+  }
+
+  .account-stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .account-page {
+    padding: 35px 14px 55px;
+  }
+
+  .account-welcome {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .account-welcome h1 {
+    font-size: 30px;
+  }
+
+  .account-section {
+    padding: 18px;
+  }
+
+  .account-profile-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .orders-table-heading,
+  .orders-table-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .orders-table-heading span:nth-child(n+3),
+  .orders-table-row > span:nth-of-type(n+2),
+  .orders-table-row > strong:nth-of-type(2) {
+    display: none;
+  }
+
+  .account-section-header h2 {
+    font-size: 17px;
+  }
+}
+/* Empty Orders */
+
+.account-empty-orders {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.account-empty-orders > svg {
+  font-size: 35px;
+  color: #159a91;
+  margin-bottom: 15px;
+}
+
+.account-empty-orders h3 {
+  color: #142d4e;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.account-empty-orders p {
+  color: #94a3b8;
+  font-size: 13px;
+  margin: 10px auto 20px;
+  max-width: 350px;
+}
+
+.account-empty-orders a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #159a91;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* Additional Order Statuses */
+
+.order-status.completed {
+  color: #10b981;
+}
+
+.order-status.cancelled {
+  color: #ef4444;
+}

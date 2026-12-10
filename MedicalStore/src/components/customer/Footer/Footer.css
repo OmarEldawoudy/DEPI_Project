@@ -1,0 +1,365 @@
+/* ==============================
+   Main Footer
+================================= */
+
+.main-footer {
+  width: 100%;
+  background-color: #142d4e;
+  color: white;
+  font-family: Arial, sans-serif;
+  margin-top: 70px;
+  position: relative;
+}
+
+.main-footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(
+    to right,
+    #159a91 0%,
+    #159a91 65%,
+    #ff9466 65%,
+    #ff9466 100%
+  );
+}
+
+/* ==============================
+   Footer Container
+================================= */
+
+.footer-container {
+  width: 90%;
+  max-width: 1400px;
+  margin: auto;
+}
+
+/* ==============================
+   Footer Main
+================================= */
+
+.footer-main {
+  padding: 75px 0 60px;
+}
+
+.footer-main .footer-container {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+  gap: 55px;
+}
+
+/* ==============================
+   Brand
+================================= */
+
+.footer-brand {
+  max-width: 350px;
+}
+
+.footer-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  margin-bottom: 25px;
+}
+
+.footer-logo-icon {
+  width: 48px;
+  height: 48px;
+  background-color: #159a91;
+  color: white;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+}
+
+.footer-logo-text h2 {
+  color: white;
+  font-size: 21px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.footer-logo-text h2 span {
+  color: #159a91;
+}
+
+.footer-logo-text small {
+  display: block;
+  color: #a8bacd;
+  font-size: 10px;
+  margin-top: 4px;
+}
+
+.footer-description {
+  color: #b5c3d2;
+  font-size: 13px;
+  line-height: 1.9;
+  margin-bottom: 28px;
+}
+
+/* ==============================
+   Social Links
+================================= */
+
+.footer-socials > span {
+  display: block;
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 13px;
+}
+
+.footer-social-icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-social-icons a {
+  width: 35px;
+  height: 35px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.footer-social-icons a:hover {
+  background-color: #159a91;
+  transform: translateY(-3px);
+}
+
+/* ==============================
+   Footer Columns
+================================= */
+
+.footer-column h3 {
+  color: white;
+  font-size: 16px;
+  font-weight: 800;
+  margin-bottom: 25px;
+  position: relative;
+  padding-bottom: 12px;
+}
+
+.footer-column h3::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 35px;
+  height: 3px;
+  background-color: #ff9466;
+  border-radius: 5px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column li {
+  margin-bottom: 16px;
+}
+
+.footer-column li a {
+  color: #b5c3d2;
+  font-size: 13px;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.footer-column li a:hover {
+  color: #159a91;
+  padding-left: 5px;
+}
+
+/* ==============================
+   Help Box
+================================= */
+
+.footer-help-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 25px;
+}
+
+.footer-help-icon {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  background-color: #159a91;
+  color: white;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+}
+
+.footer-help-box strong {
+  display: block;
+  color: white;
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+.footer-help-box p {
+  color: #b5c3d2;
+  font-size: 11px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ==============================
+   Footer Bottom
+================================= */
+
+.footer-bottom {
+  background-color: #10243d;
+  padding: 22px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footer-bottom .footer-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-bottom p {
+  color: #9aacc0;
+  font-size: 12px;
+  margin: 0;
+}
+
+.footer-bottom-tagline {
+  color: #159a91 !important;
+}
+
+/* ==============================
+   Responsive
+================================= */
+
+@media (max-width: 1100px) {
+
+  .footer-main .footer-container {
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 40px;
+  }
+
+  .footer-service {
+    grid-column: 2 / 4;
+  }
+
+  .footer-help-box {
+    max-width: 300px;
+  }
+
+}
+
+/* ==============================
+   Tablet
+================================= */
+
+@media (max-width: 750px) {
+
+  .footer-main {
+    padding: 60px 0 45px;
+  }
+
+  .footer-main .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px 30px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+    max-width: 450px;
+  }
+
+  .footer-service {
+    grid-column: auto;
+  }
+
+}
+
+/* ==============================
+   Mobile
+================================= */
+
+@media (max-width: 500px) {
+
+  .footer-container {
+    width: 90%;
+  }
+
+  .footer-main {
+    padding: 50px 0 35px;
+  }
+
+  .footer-main .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px 20px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-column h3 {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  .footer-column li {
+    margin-bottom: 14px;
+  }
+
+  .footer-column li a {
+    font-size: 12px;
+  }
+
+  .footer-service {
+    grid-column: 1 / -1;
+  }
+
+  .footer-help-box {
+    max-width: 100%;
+  }
+
+  .footer-bottom {
+    padding: 20px 0;
+  }
+
+  .footer-bottom .footer-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .footer-bottom p {
+    font-size: 11px;
+    line-height: 1.6;
+  }
+
+}
